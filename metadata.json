@@ -1,0 +1,6 @@
+{
+  "name": "Chrono Widgets",
+  "description": "Customizable digital and analog clock home screen widgets with neon, minimalist, LED, and glassmorphic styles",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

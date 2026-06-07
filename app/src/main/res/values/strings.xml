@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Chrono Widgets</string>
+    <string name="widget_title">Chrono Widget</string>
+    <string name="widget_description">Um relógio customizável lindo com design moderno, neon ou clássico.</string>
+</resources>
